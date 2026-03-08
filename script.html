@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Retrieving Data...</title>
+    </head>
+    <body>
+        <h1>Retrieving...</h1>
+        <script>
+            fetch('/api/usersports').then(response => response.json())
+            .then(sports => {console.log(sports), console.log("Ethan's sport is " + sports[0].sport)});
+            
+        </script>
+    </body>
+</html>
